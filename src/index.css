@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html { height: 100%; }
+
+  body {
+    height: 100%;
+    margin: 0;
+    background-color: #1a1a2e;
+    color: #e5e7eb;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    font-size: 14px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  #root { height: 100%; display: flex; flex-direction: column; }
+
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { background: #1f2037; }
+  ::-webkit-scrollbar-thumb { background: #4b5563; border-radius: 3px; }
+  ::-webkit-scrollbar-thumb:hover { background: #6b7280; }
+
+  a { color: inherit; text-decoration: none; }
+
+  input, textarea, select {
+    background-color: #1f2937;
+    color: #e5e7eb;
+    border: 1px solid #374151;
+    border-radius: 4px;
+    padding: 6px 10px;
+    outline: none;
+  }
+  input:focus, textarea:focus, select:focus {
+    border-color: #0078d4;
+    box-shadow: 0 0 0 2px rgba(0,120,212,0.25);
+  }
+
+  button { cursor: pointer; }
+
+  code {
+    font-family: ui-monospace, Consolas, 'Courier New', monospace;
+    font-size: 12px;
+    background: #111827;
+    padding: 1px 4px;
+    border-radius: 3px;
+  }
+}
